@@ -1,0 +1,27 @@
+<nav class="bg-gray-800 text-white p-4 flex justify-center items-center gap-4">
+  <a *ngIf="!user" routerLink="/login" class="hover:underline cursor-pointer">
+    Login
+  </a>
+
+  <a *ngIf="!user" routerLink="/register" class="hover:underline cursor-pointer">
+    Register
+  </a>
+
+  <a
+    *ngIf="user?.role=== 'organizer'"
+    routerLink="/create-events"
+    class="hover:underline cursor-pointer"
+  >
+    Create Event
+  </a>
+
+  <!-- <button
+    *ngIf="user"
+    (click)="logout()"
+    class="bg-red-500 px-4 py-2 rounded hover:bg-red-600"
+  >
+    Logout
+  </button> -->
+</nav>
+
+<router-outlet></router-outlet>

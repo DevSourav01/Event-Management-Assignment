@@ -1,0 +1,50 @@
+<div class="min-h-screen bg-gray-100 flex items-center justify-center px-4 py-10">
+  <div class="w-full max-w-xl bg-white shadow-lg rounded-2xl p-6 space-y-4">
+    <h2 class="text-2xl font-bold text-gray-800 text-center mb-4">Create Event</h2>
+
+    <input
+      type="text"
+      placeholder="Event Title"
+      [(ngModel)]="eventData.title"
+      name="title"
+      class="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+    />
+
+    <textarea
+      placeholder="Event Description"
+      [(ngModel)]="eventData.description"
+      name="description"
+      rows="4"
+      class="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+    ></textarea>
+
+    <input
+      type="date"
+      [(ngModel)]="eventData.date"
+      name="date"
+      class="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+    />
+
+    <input
+      type="time"
+      [(ngModel)]="eventData.time"
+      name="time"
+      class="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+    />
+
+    <input
+      type="text"
+      placeholder="Location"
+      [(ngModel)]="eventData.location"
+      name="location"
+      class="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+    />
+
+    <button
+      (click)="createEvent()"
+      class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition"
+    >
+      Create Event
+    </button>
+  </div>
+</div>
